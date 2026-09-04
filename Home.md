@@ -10,3 +10,11 @@ Welcome to the GenesisForms wiki — documentation for GenesisForms, a server-si
 - [Custom Mega Evolutions](Custom-Mega-Evolutions) — a step-by-step guide to adding your own Mega Evolution.
 
 See the sidebar for the full list of config file pages.
+
+[Join The Discord!](https://discord.com/invite/2tWgRJQPyB)
+
+---
+
+### AI Usage Notice
+
+I use AI tools in a limited, supportive capacity — specifically for formatting messages and reviewing my own work for bugs. AI is not used to generate any images or substantial code in my projects; all artwork and code is created by real artists, contributors, and me.
